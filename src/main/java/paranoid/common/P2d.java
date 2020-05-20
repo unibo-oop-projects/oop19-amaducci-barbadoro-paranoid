@@ -75,7 +75,6 @@ public class P2d implements Serializable {
      * two P2d are considered equal if their fields are equal.
      */
     @Override
-    @SuppressWarnings("PMD.SimplifyBooleanReturns")
     public boolean equals(final Object obj) {
         if (this == obj) {
             return true;

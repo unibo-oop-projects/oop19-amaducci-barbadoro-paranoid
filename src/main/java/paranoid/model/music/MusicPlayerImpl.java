@@ -63,7 +63,6 @@ public class MusicPlayerImpl implements MusicPlayer {
      * {@inheritDoc}
      */
     @Override
-    @SuppressWarnings("PMD.CloseResource")
     public void playEffect(final Effect effect) {
         if (isEffectEnable) {
             try (AudioInputStream audioIn = AudioSystem.getAudioInputStream(effect.getLocation())) {
